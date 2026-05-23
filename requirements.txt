@@ -1,0 +1,7 @@
+opencv-python
+face-recognition
+numpy
+imutils
+deepface
+tensorflow
+tf-keras
